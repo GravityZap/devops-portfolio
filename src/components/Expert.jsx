@@ -10,7 +10,7 @@ export default function Expert() {
 
       <div style={styles.grid}>
         <CaseStudyCard
-          title="Cloud & Platform Engineering – International AWS Platform"
+          title="Cloud & Platform Engineering – International AWS|Azure Platform"
           role="Senior DevOps / Cloud Engineer"
           context="Long-term development of a central cloud platform for international product and data teams."
 
@@ -21,7 +21,7 @@ export default function Expert() {
           ]}
 
           responsibilities={[
-            "Design and maintenance of AWS-based infrastructure",
+            "Design and maintenance of AWS|Azure-based infrastructure",
             "Development of container platforms (Docker, Rancher)",
             "Building and maintaining CI/CD pipelines",
             "Automation of environments and operational processes",
@@ -39,6 +39,8 @@ export default function Expert() {
 
           stack={[
             "AWS (EC2, S3, RDS, Aurora, Redshift, IAM, CloudWatch)",
+            "Azure (Azure App Service (Linux), Azure Container Registry (ACR), Azure Key Vault, Azure Service Connections)",
+            "Azure DevOps",
             "Docker, Rancher",
             "Jenkins (multi-node, declarative pipelines)",
             "Linux, Ansible",
