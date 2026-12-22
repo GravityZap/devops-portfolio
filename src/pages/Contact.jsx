@@ -5,14 +5,19 @@ export default function Contact() {
   return (
     <motion.main {...pageMotion} style={styles.page}>
       <section style={styles.hero}>
-        <h1>Let’s build something solid</h1>
+        <h1>Contact</h1>
         <p style={styles.subtitle}>
-          If you’re looking for a DevOps / Platform Engineer who builds reliable
-          delivery systems and cloud platforms — let’s talk.
+          Professional contact and project enquiries in Poland and internationally.
         </p>
       </section>
 
       <section style={styles.cards}>
+        <ContactCard
+          title="ELNIVO"
+          desc="DevOps and IT automation services."
+          link="https://elnivo.pl/en/devops/"
+          action="Explore services →"
+        />
         <ContactCard
           title="LinkedIn"
           desc="Professional profile, experience and recommendations."
@@ -22,23 +27,17 @@ export default function Contact() {
 
         <ContactCard
           title="GitHub"
-          desc="Public repositories, CI/CD demos and platform projects."
+          desc="Selected technical projects and source code."
           link="https://github.com/GravityZap"
           action="View repositories →"
         />
 
         <ContactCard
           title="Email"
-          desc="Direct contact for collaboration or job opportunities."
+          desc="Professional enquiries."
           link="mailto:maciek.hofman@gmail.com"
           action="Send email →"
         />
-      </section>
-
-      <section style={styles.footer}>
-        <p>
-          Based in Europe · Open to remote and international projects
-        </p>
       </section>
     </motion.main>
   );

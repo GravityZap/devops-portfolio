@@ -1,15 +1,12 @@
-export default function CaseStudyCard({ title, role, context, goal, responsibilities, stack, architecture, results }) {
+export default function CaseStudyCard({ title, role, context, responsibilities, stack }) {
     return (
       <div style={styles.card}>
         <h3 style={styles.title}>{title}</h3>
         <p style={styles.meta}><strong>Role:</strong> {role}</p>
         <p style={styles.meta}><strong>Context:</strong> {context}</p>
   
-        <Section title="Goal" items={goal} />
         <Section title="Responsibilities" items={responsibilities} />
-        <Section title="Architecture & Solutions" items={architecture} />
         <Section title="Tech stack" items={stack} />
-        <Section title="Results & impact" items={results} />
       </div>
     );
   }

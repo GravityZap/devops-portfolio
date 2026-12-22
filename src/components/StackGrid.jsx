@@ -2,15 +2,14 @@
 import { motion } from "framer-motion";
 
 const stack = [
-  "AWS", "Azure", "Terraform", "Rancher", "Docker",
-  "GitHub Actions", "Azure DevOps", "Linux", "Cloudflare",
-  "Jenkins", "Ansible", "Datadog", "Pingdom", "Sophos", "MySQL"
+  "Azure DevOps", "Docker", "GitHub Actions", "Linux",
+  "Bash", "Git", "Cloudflare", "Azure"
 ];
 
 export default function StackGrid() {
   return (
     <section style={styles.section}>
-      <h2 style={styles.header}>Tech stack</h2>
+      <h2 style={styles.header}>Core technologies</h2>
 
       <div style={styles.grid}>
         {stack.map((tech, i) => (

@@ -3,17 +3,16 @@ import { motion } from "framer-motion";
 
 const projects = [
   {
-    name: "DevOps Portfolio Platform",
-    desc: "Production-style CI/CD platform delivering this website with environment separation, quality gates and automated releases.",
-    stack: ["React", "Vite", "GitHub Actions", "GitHub Pages", "CI/CD"],
-    repo: "https://github.com/GravityZap/devops-portfolio",
-    live: "https://maciejhofman.cloud"
+    name: "ELNIVO — Cloudflare Migration",
+    desc: "Own business website migrated from GitHub Pages to Cloudflare. Automated builds, security headers and deployment validation.",
+    stack: ["Cloudflare", "Git", "CI/CD", "DNS"],
+    live: "https://elnivo.pl"
   },
   {
-    name: "Azure Terraform Infracost FinOps CI",
-    desc: "Production-inspired Azure platform project integrating Terraform, Infracost and CI pipelines to introduce automated cloud cost estimation and FinOps feedback directly into pull requests.",
-    stack: ["Azure", "Terraform", "Infracost", "GitHub Actions", "Azure DevOps", "FinOps", "CI/CD"],
-    repo: "https://github.com/GravityZap/azure-terraform-infracost-finops-ci"
+    name: "DevOps Portfolio",
+    desc: "Personal website with automated linting, builds and deployment to GitHub Pages.",
+    stack: ["GitHub Actions", "React", "Vite"],
+    repo: "https://github.com/GravityZap/devops-portfolio"
   }
 ];
 
@@ -21,9 +20,9 @@ export default function Projects() {
   return (
     <motion.main {...pageMotion} style={styles.page}>
       <header style={styles.header}>
-        <h1>Public Projects</h1>
+        <h1>Selected Projects</h1>
         <p style={styles.subtitle}>
-          Selected public repositories demonstrating cloud, platform and automation engineering.
+          Selected personal and business projects.
         </p>
       </header>
 
@@ -52,8 +51,8 @@ export default function Projects() {
             </div>
 
             <div style={styles.actions}>
-              <ActionLink href={p.repo}>GitHub →</ActionLink>
-              {p.live && <ActionLink href={p.live}>Live demo →</ActionLink>}
+              {p.repo && <ActionLink href={p.repo}>GitHub →</ActionLink>}
+              {p.live && <ActionLink href={p.live}>Visit website →</ActionLink>}
             </div>
           </motion.div>
         ))}

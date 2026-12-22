@@ -1,10 +1,8 @@
-console.log("HOME RENDER");
 /* eslint-disable-next-line no-unused-vars */
 import { motion } from "framer-motion";
 import Hero from "../components/Hero";
 import WhatIDo from "../components/WhatIDo";
 import StackGrid from "../components/StackGrid";
-import DevOps from "../components/DevOps";
 
 export default function Home() {
   return (
@@ -12,7 +10,6 @@ export default function Home() {
       <Hero />
       <WhatIDo />
       <StackGrid />
-      <DevOps />
     </motion.main>
   );
 }

@@ -2,9 +2,9 @@
 import { motion } from "framer-motion";
 
 const items = [
-  { title: "Cloud & Platform", desc: "Designing and building cloud-native platforms." },
-  { title: "CI/CD & Automation", desc: "Delivery pipelines, quality gates and release automation." },
-  { title: "Infrastructure as Code", desc: "Terraform-driven, reproducible cloud environments." }
+  { title: "CI/CD Engineering", desc: "Azure DevOps, GitHub Actions and reliable software delivery." },
+  { title: "Containerization", desc: "Docker and repeatable application environments." },
+  { title: "IT Automation", desc: "Linux automation, deployment and technical troubleshooting." }
 ];
 
 export default function WhatIDo() {

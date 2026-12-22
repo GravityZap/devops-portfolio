@@ -11,21 +11,19 @@ export default function Hero() {
         transition={{ duration: 0.8 }}
         style={styles.content}
       >
-        <span style={styles.badge}>DevOps / Platform Engineer</span>
+        <span style={styles.badge}>DevOps & IT Automation Engineer</span>
 
         <h1 style={styles.title}>
-          Building cloud platforms <br />
-          and delivery systems
+          Maciej Hofman
         </h1>
 
         <p style={styles.subtitle}>
-          Multi-cloud experience across AWS and Azure.  
-          Focused on CI/CD, Infrastructure as Code and platform engineering.
+          CI/CD, containerization and practical IT automation.
         </p>
 
         <div style={styles.actions}>
-          <Link to="/platform" style={styles.primary}>Platform</Link>
-          <Link to="/contact" style={styles.secondary}>Contact</Link>
+          <Link to="/projects" style={styles.primary}>Selected Projects</Link>
+          <a href="https://elnivo.pl/en/devops/" style={styles.secondary}>ELNIVO Services</a>
         </div>
       </motion.div>
 

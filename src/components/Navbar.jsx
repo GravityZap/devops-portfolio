@@ -22,10 +22,8 @@ export default function Navbar() {
           {open && (
             <div style={styles.mobileMenu}>
               <MobileNavItem to="/" onClick={() => setOpen(false)}>Home</MobileNavItem>
-              <MobileNavItem to="/platform" onClick={() => setOpen(false)}>Platform</MobileNavItem>
               <MobileNavItem to="/experience" onClick={() => setOpen(false)}>Experience</MobileNavItem>
-              <MobileNavItem to="/case-studies" onClick={() => setOpen(false)}>Case Studies</MobileNavItem>
-              <MobileNavItem to="/projects" onClick={() => setOpen(false)}>Projects</MobileNavItem>
+              <MobileNavItem to="/projects" onClick={() => setOpen(false)}>Selected Projects</MobileNavItem>
               <MobileNavItem to="/contact" onClick={() => setOpen(false)}>Contact</MobileNavItem>
             </div>
           )}
@@ -33,10 +31,8 @@ export default function Navbar() {
       ) : (
         <div style={styles.links}>
           <NavItem to="/">Home</NavItem>
-          <NavItem to="/platform">Platform</NavItem>
           <NavItem to="/experience">Experience</NavItem>
-          <NavItem to="/case-studies">Case Studies</NavItem>
-          <NavItem to="/projects">Projects</NavItem>
+          <NavItem to="/projects">Selected Projects</NavItem>
           <NavItem to="/contact">Contact</NavItem>
         </div>
       )}
